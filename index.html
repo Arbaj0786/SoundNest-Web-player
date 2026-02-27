@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundNest Web Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-mark" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+                <span class="logo-text">SoundNest</span>
+            </div>
+
+            <nav class="nav-block">
+                <button class="nav-item active">Home</button>
+                <button class="nav-item">Search</button>
+            </nav>
+
+            <section class="library">
+                <div class="library-header">
+                    <span>Your Library</span>
+                    <button>+</button>
+                </div>
+                <div class="library-card">
+                    <h4>Create your first playlist</h4>
+                    <p>It's easy, we'll help you</p>
+                    <button id="create-playlist-btn">Create playlist</button>
+                </div>
+                <div class="library-card">
+                    <h4>Let's find some podcasts to follow</h4>
+                    <p>We'll keep you updated on new episodes</p>
+                    <button>Browse podcasts</button>
+                </div>
+                <div class="playlist-section">
+                    <h4>Your Playlists</h4>
+                    <ul id="playlist-list"></ul>
+                </div>
+            </section>
+
+            <div class="footer-links">
+                <span>Legal</span>
+                <span>Privacy Center</span>
+                <span>Cookies</span>
+                <span>About Ads</span>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="topbar">
+                <div class="arrows">
+                    <button class="circle-btn">&#10094;</button>
+                    <button class="circle-btn">&#10095;</button>
+                </div>
+                <div class="top-actions">
+                    <button class="ghost-btn">Explore Premium</button>
+                    <button class="profile-btn">Arbaj</button>
+                </div>
+            </header>
+
+            <section class="main-content">
+                <h1>Good afternoon</h1>
+
+                <div class="quick-grid">
+                    <button class="quick-card">
+                        <span class="cover c1"></span>
+                        <span>Daily Mix 1</span>
+                    </button>
+                    <button class="quick-card">
+                        <span class="cover c2"></span>
+                        <span>Top 50 - Global</span>
+                    </button>
+                    <button class="quick-card">
+                        <span class="cover c3"></span>
+                        <span>Discover Weekly</span>
+                    </button>
+                    <button class="quick-card">
+                        <span class="cover c4"></span>
+                        <span>Release Radar</span>
+                    </button>
+                    <button class="quick-card">
+                        <span class="cover c5"></span>
+                        <span>Lofi Beats</span>
+                    </button>
+                    <button class="quick-card">
+                        <span class="cover c6"></span>
+                        <span>On Repeat</span>
+                    </button>
+                </div>
+
+                <div class="shelf">
+                    <div class="shelf-head">
+                        <h2>Special lofi</h2>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="card-row">
+                        <article class="album-card" data-song="0">
+                            <div class="album-art c1"></div>
+                            <h3>Daily Mix 1</h3>
+                            <p>Chill, Pop, Lofi and more</p>
+                            <button class="play-card">&#9654;</button>
+                        </article>
+                        <article class="album-card" data-song="1">
+                            <div class="album-art c2"></div>
+                            <h3>Daily Mix 2</h3>
+                            <p>Indie, Soul and acoustic favorites</p>
+                            <button class="play-card">&#9654;</button>
+                        </article>
+                        <article class="album-card" data-song="2">
+                            <div class="album-art c3"></div>
+                            <h3>Discover Weekly</h3>
+                            <p>Your weekly mixtape of fresh music</p>
+                            <button class="play-card">&#9654;</button>
+                        </article>
+                        <article class="album-card" data-song="3">
+                            <div class="album-art c4"></div>
+                            <h3>Release Radar</h3>
+                            <p>Catch all the latest tracks</p>
+                            <button class="play-card">&#9654;</button>
+                        </article>
+                        <article class="album-card" data-song="4">
+                            <div class="album-art c5"></div>
+                            <h3>Chill Hits</h3>
+                            <p>Kick back with calm, mellow songs</p>
+                            <button class="play-card">&#9654;</button>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="shelf">
+                    <div class="shelf-head">
+                        <h2>My favourite lofi!</h2>
+                    </div>
+                    <div class="embed-wrap">
+                        <iframe data-testid="embed-iframe" style="border-radius:12px"
+                            src="https://open.spotify.com/embed/track/4kV0ugCwyF7OAb3huIdThG?utm_source=generator"
+                            width="100%" height="152" frameborder="0" allowfullscreen=""
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="shelf">
+                    <div class="shelf-head">
+                        <h2>Featured Album</h2>
+                    </div>
+                    <div class="embed-wrap">
+                        <iframe data-testid="embed-iframe" style="border-radius:12px"
+                            src="https://open.spotify.com/embed/album/0Rkv5iqjF2uenfL0OVB8hg?utm_source=generator"
+                            width="100%" height="352" frameborder="0" allowfullscreen=""
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="player">
+        <div class="now-playing">
+            <div class="mini-cover c1" id="player-cover"></div>
+            <div>
+                <strong id="song-title">Chill Vibes</strong>
+                <p id="song-artist">SoundNest Artist</p>
+            </div>
+        </div>
+
+        <div class="player-center">
+            <div class="player-controls">
+                <button id="prev" class="player-btn">&#9198;</button>
+                <button id="play" class="player-btn play-main">&#9654;</button>
+                <button id="next" class="player-btn">&#9197;</button>
+            </div>
+            <div class="progress-row">
+                <span id="current-time">0:00</span>
+                <input id="progress" type="range" min="0" max="100" value="0">
+                <span id="total-time">3:00</span>
+            </div>
+        </div>
+
+        <div class="player-right">
+            <span>Queue</span>
+            <span>Devices</span>
+            <input id="volume" type="range" min="0" max="100" value="70">
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
